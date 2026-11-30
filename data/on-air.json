@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-29T01:12:32Z",
+  "updatedAt": "2026-11-30T01:54:06Z",
   "source": "https://unpkg.com/bangumi-data/dist/data.json",
-  "count": 115,
+  "count": 116,
   "items": [
     {
       "title": "海螺小姐",
@@ -2391,14 +2391,34 @@
       "type": "web",
       "language": "ja",
       "officialSite": "https://demonscrest-anime.com/",
-      "beginDate": "2026-11-05T16:00:00.000Z",
-      "broadcast": "R/2026-11-05T16:00:00.000Z/P7D",
+      "beginDate": "2026-11-05T12:00:00.000Z",
+      "broadcast": "R/2026-11-05T12:00:00.000Z/P7D",
       "sites": [
         {
           "key": "bangumi",
           "id": "612608",
           "title": "番组计划",
           "url": "https://bgm.tv/subject/612608",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "愚者之夜",
+      "originalTitle": "フールナイト",
+      "zhHansTitles": [
+        "愚者之夜"
+      ],
+      "type": "web",
+      "language": "ja",
+      "officialSite": "https://foolnight.com",
+      "beginDate": "2026-11-25T16:00:00.000Z",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "661692",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/661692",
           "type": "info"
         }
       ]
