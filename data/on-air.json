@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-11T10:08:04Z",
+  "updatedAt": "2026-12-12T10:29:48Z",
   "source": "https://unpkg.com/bangumi-data/dist/data.json",
-  "count": 113,
+  "count": 148,
   "items": [
     {
       "title": "海螺小姐",
@@ -2355,6 +2355,727 @@
           "id": "661692",
           "title": "番组计划",
           "url": "https://bgm.tv/subject/661692",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "マリマリマリーのマリマリうまリー",
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://www.asahi.co.jp/sp/marymaryumary/",
+      "beginDate": "2026-12-02T14:10:00.000Z",
+      "broadcast": "R/2026-12-02T14:10:00.000Z/P7D"
+    },
+    {
+      "title": "转生精灵精通魔法后踏上旅程，因为长寿而成为活生生的传说",
+      "originalTitle": "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる",
+      "zhHansTitles": [
+        "转生精灵精通魔法后踏上旅程，因为长寿而成为活生生的传说"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://tenseielf.asmik-ace.co.jp/",
+      "beginDate": "2027-01-06T15:00:00.000Z",
+      "broadcast": "R/2027-01-06T15:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "609035",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/609035",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "异世界转生骚动记",
+      "originalTitle": "異世界転生騒動記",
+      "zhHansTitles": [
+        "异世界转生骚动记"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://www.soudouki.com/",
+      "beginDate": "2027-01-06T13:00:00.000Z",
+      "broadcast": "R/2027-01-06T13:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "635060",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/635060",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "LoveLive！莲之空女学院学园偶像俱乐部",
+      "originalTitle": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ",
+      "zhHansTitles": [
+        "LoveLive！莲之空女学院学园偶像俱乐部"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://www.lovelive-anime.jp/hasunosora/",
+      "beginDate": "2027-01-10T13:30:00.000Z",
+      "broadcast": "R/2027-01-10T13:30:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "638773",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/638773",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "悠久愚者阿兹利的贤者之道",
+      "originalTitle": "悠久の愚者アズリーの、賢者のすゝめ",
+      "zhHansTitles": [
+        "悠久愚者阿兹利的贤者之道"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://asley-anime.com/",
+      "beginDate": "2027-01-09T13:00:00.000Z",
+      "broadcast": "R/2027-01-09T13:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "625669",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/625669",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "入间同学入魔了！ if Episode of 魔手党",
+      "originalTitle": "魔入りました！入間くん if Episode of 魔フィア",
+      "zhHansTitles": [
+        "入间同学入魔了！ if Episode of 魔手党"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://www.nhk-character.com/chara/irumafia/",
+      "beginDate": "2027-01-04T14:00:00.000Z",
+      "broadcast": "R/2027-01-04T14:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "625303",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/625303",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "落语朱音 第二季",
+      "originalTitle": "あかね噺(第2期)",
+      "zhHansTitles": [
+        "落语朱音 第二季"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://akane-banashi.com/",
+      "beginDate": "2027-01-09T14:30:00.000Z",
+      "broadcast": "R/2027-01-09T14:30:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "662388",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/662388",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "既然要画恋爱漫画",
+      "originalTitle": "描くなるうえは",
+      "zhHansTitles": [
+        "既然要画恋爱漫画"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://kakunaru-anime.com/",
+      "beginDate": "2027-01-08T15:30:00.000Z",
+      "broadcast": "R/2027-01-08T15:30:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "609634",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/609634",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "笔、手铐和事实婚",
+      "originalTitle": "ペンと手錠と事実婚",
+      "zhHansTitles": [
+        "笔、手铐和事实婚"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://pentowappa-anime.com/",
+      "beginDate": "2027-01-09T16:00:00.000Z",
+      "broadcast": "R/2027-01-09T16:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "642052",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/642052",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "转生为胖恶女后，不知为何被最终BOSS王子大人迷恋",
+      "originalTitle": "おデブ悪女に転生したら、なぜかラスボス王子様に執着されています",
+      "zhHansTitles": [
+        "转生为胖恶女后，不知为何被最终BOSS王子大人迷恋"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://odebuakujo-anime.com/",
+      "beginDate": "2027-01-01T13:30:00.000Z",
+      "broadcast": "R/2027-01-01T13:30:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "627283",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/627283",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "异世界玩家 ー用HP1进行最强最快的迷宫攻略ー",
+      "originalTitle": "異世界マンチキン －HP1のままで最強最速ダンジョン攻略－",
+      "zhHansTitles": [
+        "异世界玩家 ー用HP1进行最强最快的迷宫攻略ー"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://isekai-munchkin.com/",
+      "beginDate": "2027-01-07T15:30:00.000Z",
+      "broadcast": "R/2027-01-07T15:30:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "523074",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/523074",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "在意的人不是他",
+      "originalTitle": "気になってる人が男じゃなかった",
+      "zhHansTitles": [
+        "在意的人不是他"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://kinioto-anime.com/",
+      "beginDate": "2027-01-08T14:45:00.000Z",
+      "broadcast": "R/2027-01-15T14:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "538296",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/538296",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "我的可爱对黑岩目高不管用 第二季",
+      "originalTitle": "黒岩メダカに私の可愛いが通じない Season2",
+      "zhHansTitles": [
+        "我的可爱对黑岩目高不管用 第二季"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://monaxmedaka.com/",
+      "beginDate": "2027-01-05T15:00:00.000Z",
+      "broadcast": "R/2027-01-05T15:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "547036",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/547036",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "拉面赤猫 第二季",
+      "originalTitle": "ラーメン赤猫 其の二",
+      "zhHansTitles": [
+        "拉面赤猫 第二季"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://ramenakaneko.com/",
+      "beginDate": "2027-01-10T08:30:00.000Z",
+      "broadcast": "R/2027-01-10T08:30:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "529756",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/529756",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "通过扭蛋增加同伴 建立最强美少女军团",
+      "originalTitle": "ガチャを回して仲間を増やす 最強の美少女軍団を作り上げろ",
+      "zhHansTitles": [
+        "通过扭蛋增加同伴 建立最强美少女军团"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://gachanime.jp/",
+      "beginDate": "2027-01-07T12:25:00.000Z",
+      "broadcast": "R/2027-01-07T12:25:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "561171",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/561171",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "被吊销冒险者执照的大叔，与爱女一起歌颂悠闲人生",
+      "originalTitle": "冒険者ライセンスを剥奪されたおっさんだけど、愛娘ができたのでのんびり人生を謳歌する",
+      "zhHansTitles": [
+        "被吊销冒险者执照的大叔，与爱女一起歌颂悠闲人生"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://boukensha-license-anime.com/",
+      "beginDate": "2027-01-07T15:00:00.000Z",
+      "broadcast": "R/2027-01-07T15:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "619614",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/619614",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "BanG Dream! MyGO!!!!! // Ave Mujica",
+      "zhHansTitles": [
+        "BanG Dream! MyGO!!!!! // Ave Mujica"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://anime.bang-dream.com/mygo-avemujica/",
+      "beginDate": "2027-01-08T14:30:00.000Z",
+      "broadcast": "R/2027-01-08T14:30:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "548133",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/548133",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "巨人大小姐",
+      "originalTitle": "ジャイアントお嬢様",
+      "zhHansTitles": [
+        "巨人大小姐"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://giant-ojosama-anime.com/",
+      "beginDate": "2027-01-11T16:30:00.000Z",
+      "broadcast": "R/2027-01-11T16:30:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "541410",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/541410",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "小红帽，在旅途中遇见尸体",
+      "originalTitle": "赤ずきん、旅の途中で死体と出会う。",
+      "zhHansTitles": [
+        "小红帽，在旅途中遇见尸体"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://akazukin-anime.com/",
+      "beginDate": "2027-01-11T14:00:00.000Z",
+      "broadcast": "R/2027-01-11T14:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "694505",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/694505",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "游戏世界转生〈地职〉～玩家从〈New Game〉游玩【地下城就职指南】～",
+      "originalTitle": "ゲーム世界転生〈ダン活〉～ゲーマーは【ダンジョン就活のススメ】を〈はじめから〉プレイする～",
+      "zhHansTitles": [
+        "游戏世界转生〈地职〉～玩家从〈New Game〉游玩【地下城就职指南】～"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://dankatsu.com/",
+      "beginDate": "2027-01-09T17:30:00.000Z",
+      "broadcast": "R/2027-01-09T17:30:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "634466",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/634466",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "贤者大叔的异世界生活日记",
+      "originalTitle": "アラフォー賢者の異世界生活日記",
+      "zhHansTitles": [
+        "贤者大叔的异世界生活日记"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://arafo-kenja.com/",
+      "beginDate": "2027-01-04T12:30:00.000Z",
+      "broadcast": "R/2027-01-04T12:30:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "643349",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/643349",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "公主骑士的小白脸",
+      "originalTitle": "姫騎士様のヒモ",
+      "zhHansTitles": [
+        "公主骑士的小白脸"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://himehimo.jp/",
+      "beginDate": "2027-01-03T14:30:00.000Z",
+      "broadcast": "R/2027-01-03T14:30:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "537727",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/537727",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "你是地雷吗？地原同学",
+      "originalTitle": "地雷なんですか？地原さん",
+      "zhHansTitles": [
+        "你是地雷吗？地原同学"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://chiharasan-anime.com/",
+      "beginDate": "2027-01-07T15:26:00.000Z",
+      "broadcast": "R/2027-01-07T15:26:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "617493",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/617493",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "离巢的魔王城",
+      "originalTitle": "すだちの魔王城",
+      "zhHansTitles": [
+        "离巢的魔王城"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://www.sudachi-anime.com/",
+      "beginDate": "2027-01-04T14:30:00.000Z",
+      "broadcast": "R/2027-01-04T14:30:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "663525",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/663525",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "我这个真正的圣女遭到放逐。所以这个国家要完蛋了",
+      "originalTitle": "真の聖女である私は追放されました。だからこの国はもう終わりです",
+      "zhHansTitles": [
+        "我这个真正的圣女遭到放逐。所以这个国家要完蛋了"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://www.shinnoseijo-anime.com/",
+      "beginDate": "2027-01-10T14:00:00.000Z",
+      "broadcast": "R/2027-01-10T14:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "677162",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/677162",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "残月下的梅赛德斯～转生成吸血鬼贵族却面临被抛弃的命运，所以我要制霸地下城～",
+      "originalTitle": "欠けた月のメルセデス",
+      "zhHansTitles": [
+        "残月下的梅赛德斯～转生成吸血鬼贵族却面临被抛弃的命运，所以我要制霸地下城～"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://mercedes-anime.com/",
+      "beginDate": "2027-01-10T07:30:00.000Z",
+      "broadcast": "R/2027-01-10T07:30:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "576533",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/576533",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "物理魔法使马修 三魔对争神觉者最终试验篇",
+      "originalTitle": "マッシュル-MASHLE- 三魔対争神覚者最終試験編",
+      "zhHansTitles": [
+        "物理魔法使马修 三魔对争神觉者最终试验篇"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://mashle.pw/",
+      "beginDate": "2027-01-09T15:00:00.000Z",
+      "broadcast": "R/2027-01-09T15:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "496391",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/496391",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "爱情接合器",
+      "originalTitle": "電撃デイジー",
+      "zhHansTitles": [
+        "爱情接合器"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://dengeki-daisy.com/",
+      "beginDate": "2027-01-09T14:30:00.000Z",
+      "broadcast": "R/2027-01-09T14:30:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "658909",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/658909",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "杂用赋与术师发现自己是最强之前",
+      "originalTitle": "雑用付与術師が自分の最強に気付くまで",
+      "zhHansTitles": [
+        "杂用赋与术师发现自己是最强之前"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://zatsuyofuyo-pr.com/",
+      "beginDate": "2027-01-04T13:00:00.000Z",
+      "broadcast": "R/2027-01-04T13:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "636493",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/636493",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "平屋小品",
+      "originalTitle": "ひらやすみ",
+      "zhHansTitles": [
+        "平屋小品"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://hirayasumi-anime.jp/",
+      "beginDate": "2027-01-09T14:45:00.000Z",
+      "broadcast": "R/2027-01-09T14:45:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "572435",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/572435",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "用锅子挡子弹的同时",
+      "originalTitle": "鍋に弾丸を受けながら",
+      "zhHansTitles": [
+        "用锅子挡子弹的同时"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://nabetama.asmik-ace.co.jp/",
+      "beginDate": "2027-01-05T16:29:00.000Z",
+      "broadcast": "R/2027-01-05T16:29:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "663533",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/663533",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "在遍地都是丧尸的世界里唯独我不被袭击",
+      "originalTitle": "ゾンビのあふれた世界で俺だけが襲われない",
+      "zhHansTitles": [
+        "在遍地都是丧尸的世界里唯独我不被袭击"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://zom-ore.com/",
+      "beginDate": "2027-01-01T16:00:00.000Z",
+      "broadcast": "R/2027-01-01T16:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "478555",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/478555",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "CHARISMA",
+      "originalTitle": "カリスマ",
+      "zhHansTitles": [
+        "CHARISMA"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://anime.charisma-house.com/",
+      "beginDate": "2027-01-07T14:56:00.000Z",
+      "broadcast": "R/2027-01-07T14:56:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "611884",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/611884",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "虎鸫",
+      "originalTitle": "虎鶫 -TSUGUMI PROJECT-",
+      "zhHansTitles": [
+        "虎鸫"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://toratsugumi.jp/",
+      "beginDate": "2027-01-07T14:30:00.000Z",
+      "broadcast": "R/2027-01-07T14:30:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "668372",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/668372",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "伤口和绷带",
+      "originalTitle": "傷口と包帯",
+      "zhHansTitles": [
+        "伤口和绷带"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://houtaidoumei.com/",
+      "beginDate": "2027-01-09T17:00:00.000Z",
+      "broadcast": "R/2027-01-09T17:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "668211",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/668211",
           "type": "info"
         }
       ]
