@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-18T23:37:05Z",
+  "updatedAt": "2026-12-19T22:58:03Z",
   "source": "https://unpkg.com/bangumi-data/dist/data.json",
-  "count": 148,
+  "count": 171,
   "items": [
     {
       "title": "海螺小姐",
@@ -600,6 +600,25 @@
           "id": "651872",
           "title": "番组计划",
           "url": "https://bgm.tv/subject/651872",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "Fate/Grand Order 藤丸立香想不明白 第4季",
+      "originalTitle": "Fate/Grand Order 藤丸立香はわからない Season4",
+      "zhHansTitles": [
+        "Fate/Grand Order 藤丸立香想不明白 第4季"
+      ],
+      "type": "web",
+      "language": "ja",
+      "beginDate": "2026-08-06T16:00:00.000Z",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "688838",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/688838",
           "type": "info"
         }
       ]
@@ -2319,6 +2338,23 @@
       ]
     },
     {
+      "title": "マゼンチュ",
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://www.ktv.jp/mazenchu/",
+      "beginDate": "2026-10-06T16:00:00.000Z",
+      "broadcast": "R/2026-10-06T16:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "701779",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/701779",
+          "type": "info"
+        }
+      ]
+    },
+    {
       "title": "恶魔纹章",
       "originalTitle": "デモンズ・クレスト",
       "zhHansTitles": [
@@ -2366,6 +2402,48 @@
       "officialSite": "https://www.asahi.co.jp/sp/marymaryumary/",
       "beginDate": "2026-12-02T14:10:00.000Z",
       "broadcast": "R/2026-12-02T14:10:00.000Z/P7D"
+    },
+    {
+      "title": "物语系列 外传季\u0026怪物季：业物语 火怜逢我",
+      "originalTitle": "業物語 かれんオウガ",
+      "zhHansTitles": [
+        "物语系列 外传季\u0026怪物季：业物语 火怜逢我"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://www.monogatari-series.com/oms/",
+      "beginDate": "2026-12-31T12:00:00.000Z",
+      "broadcast": "R/2026-12-31T12:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "567936",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/567936",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "魂环",
+      "originalTitle": "スピリットサークル",
+      "zhHansTitles": [
+        "魂环"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://www.spiritcircle.jp/",
+      "beginDate": "2026-12-27T09:00:00.000Z",
+      "broadcast": "R/2026-12-27T09:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "718694",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/718694",
+          "type": "info"
+        }
+      ]
     },
     {
       "title": "转生精灵精通魔法后踏上旅程，因为长寿而成为活生生的传说",
@@ -2727,7 +2805,9 @@
       "title": "小红帽，在旅途中遇见尸体",
       "originalTitle": "赤ずきん、旅の途中で死体と出会う。",
       "zhHansTitles": [
-        "小红帽，在旅途中遇见尸体"
+        "小红帽，在旅途中遇见尸体",
+        "小红帽、在旅途中偶遇尸体。",
+        "小红帽在旅行中遇见了……"
       ],
       "type": "tv",
       "language": "ja",
@@ -2895,7 +2975,8 @@
       "title": "物理魔法使马修 三魔对争神觉者最终试验篇",
       "originalTitle": "マッシュル-MASHLE- 三魔対争神覚者最終試験編",
       "zhHansTitles": [
-        "物理魔法使马修 三魔对争神觉者最终试验篇"
+        "物理魔法使马修 三魔对争神觉者最终试验篇",
+        "物理魔法使马修 第三季"
       ],
       "type": "tv",
       "language": "ja",
@@ -3076,6 +3157,403 @@
           "id": "668211",
           "title": "番组计划",
           "url": "https://bgm.tv/subject/668211",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "蝙蝠杀手",
+      "originalTitle": "ムルシエラゴ",
+      "zhHansTitles": [
+        "蝙蝠杀手"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://murcielago-anime.com/",
+      "beginDate": "2027-01-09T13:30:00.000Z",
+      "broadcast": "R/2027-01-09T13:30:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "665415",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/665415",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "香格里拉·弗陇提亚～屎作猎人向神作发起挑战～ 第三季",
+      "originalTitle": "シャングリラ・フロンティア～クソゲーハンター、神ゲーに挑まんとす～ 3rd season",
+      "zhHansTitles": [
+        "香格里拉·弗陇提亚～屎作猎人向神作发起挑战～ 第三季",
+        "香格里拉边境~粪作猎人向神作游戏发起挑战~ 第三季",
+        "香格里拉・开拓异境～粪作猎手挑战神作～ 第三季",
+        "香格里拉边境 第三季"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://anime.shangrilafrontier.com/",
+      "beginDate": "2027-01-10T08:00:00.000Z",
+      "broadcast": "R/2027-01-10T08:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "548905",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/548905",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "一拳超人 第三季 第2部分",
+      "originalTitle": "ワンパンマン(第3期第2クール)",
+      "zhHansTitles": [
+        "一拳超人 第三季 第2部分"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "http://onepunchman-anime.net/",
+      "beginDate": "2027-01-09T14:00:00.000Z",
+      "broadcast": "R/2027-01-09T14:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "618527",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/618527",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "在异世界获得超强能力的我，在现实世界照样无敌～等级提升改变人生命运～ 第二季",
+      "originalTitle": "異世界でチート能力を手にした俺は、現実世界をも無双する～レベルアップは人生を変えた～ 2nd Season",
+      "zhHansTitles": [
+        "在异世界获得超强能力的我，在现实世界照样无敌～等级提升改变人生命运～ 第二季"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://www.iseleve.com/",
+      "beginDate": "2027-01-12T15:30:00.000Z",
+      "broadcast": "R/2027-01-12T15:30:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "638290",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/638290",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "杀手寓言 第二季",
+      "originalTitle": "ザ・ファブル(第2期)",
+      "zhHansTitles": [
+        "杀手寓言 第二季"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://www.vap.co.jp/the-fable-anime/",
+      "beginDate": "2027-01-09T15:55:00.000Z",
+      "broadcast": "R/2027-01-09T15:55:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "639020",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/639020",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "恶女不才，请多关照 ～雏宫蝶鼠换身传～第2部分",
+      "originalTitle": "ふつつかな悪女ではございますが～雛宮蝶鼠とりかえ伝～(第2クール)",
+      "zhHansTitles": [
+        "恶女不才，请多关照 ～雏宫蝶鼠换身传～第2部分",
+        "虽然我是不完美恶女 ～雏宫蝶鼠替换传～ 第2部分",
+        "我是不才恶女 ～雏宫蝶鼠互换传～ 第2部分"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://futsutsuka.net/",
+      "beginDate": "2026-01-10T14:45:00.000Z",
+      "broadcast": "R/2026-01-10T14:45:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "705345",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/705345",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "历史之眼",
+      "originalTitle": "ヒストリエ",
+      "zhHansTitles": [
+        "历史之眼"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://www.historie.info/",
+      "beginDate": "2026-01-07T16:23:00.000Z",
+      "broadcast": "R/2026-01-07T16:23:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "619074",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/619074",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "猫与龙 第二季",
+      "originalTitle": "猫と竜(第2期)",
+      "zhHansTitles": [
+        "猫与龙 第二季"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://nekoryuu-pr.com/",
+      "beginDate": "2027-01-09T12:00:00.000Z",
+      "broadcast": "R/2027-01-09T12:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "703539",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/703539",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "SSS级重生猎人",
+      "originalTitle": "死して生きるSSS級ハンター",
+      "zhHansTitles": [
+        "SSS级重生猎人"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://sss-revival.com/",
+      "beginDate": "2027-01-06T15:45:00.000Z",
+      "broadcast": "R/2027-01-06T15:45:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "700399",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/700399",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "婚姻剧毒 第二季",
+      "originalTitle": "マリッジトキシン 第2期",
+      "zhHansTitles": [
+        "婚姻剧毒 第二季"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://marriagetoxin-anime.com/",
+      "beginDate": "2027-01-07T14:30:00.000Z",
+      "broadcast": "R/2027-01-07T14:30:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "664921",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/664921",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "风之继承者",
+      "originalTitle": "風を継ぐもの",
+      "zhHansTitles": [
+        "风之继承者",
+        "继承风之人"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://kaze-tsugu.com/",
+      "beginDate": "2027-01-10T14:30:00.000Z",
+      "broadcast": "R/2027-01-10T14:30:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "584910",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/584910",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "世界顶尖的暗杀者转生为异世界贵族 第二季",
+      "originalTitle": "世界最高の暗殺者、異世界貴族に転生する Season 2",
+      "zhHansTitles": [
+        "世界顶尖的暗杀者转生为异世界贵族 第二季"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://ansatsu-kizoku.jp/",
+      "beginDate": "2027-01-13T14:30:00.000Z",
+      "broadcast": "R/2027-01-13T14:30:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "456077",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/456077",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "茉莉花官吏传",
+      "originalTitle": "茉莉花官吏伝",
+      "zhHansTitles": [
+        "茉莉花官吏传"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://matsurika-anime.com/",
+      "beginDate": "2027-01-05T14:00:00.000Z",
+      "broadcast": "R/2027-01-05T14:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "590392",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/590392",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "祝福 BLESS",
+      "originalTitle": "ブレス",
+      "zhHansTitles": [
+        "祝福 BLESS"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://bless-anime.com/",
+      "beginDate": "2027-01-08T14:30:00.000Z",
+      "broadcast": "R/2027-01-08T14:30:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "633697",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/633697",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "坂本日常 第二季",
+      "originalTitle": "SAKAMOTO DAYS 第2期",
+      "zhHansTitles": [
+        "坂本日常 第二季"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://sakamotodays.jp/",
+      "beginDate": "2027-01-18T15:00:00.000Z",
+      "broadcast": "R/2027-01-18T15:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "616760",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/616760",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "与可爱剑圣女师傅的幸福同居生活",
+      "originalTitle": "同居している剣聖の女師匠が可愛すぎて毎日幸せです",
+      "zhHansTitles": [
+        "与可爱剑圣女师傅的幸福同居生活"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://onnashisho.deregula.com/",
+      "beginDate": "2027-01-03T16:05:00.000Z",
+      "broadcast": "R/2027-01-03T16:05:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "622045",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/622045",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "迷途偶像地狱变",
+      "originalTitle": "はぐれアイドル地獄変",
+      "zhHansTitles": [
+        "迷途偶像地狱变"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://hagureidol.deregula.com/",
+      "beginDate": "2027-01-05T16:00:00.000Z",
+      "broadcast": "R/2027-01-05T16:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "718899",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/718899",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "メラ×デス 死神と僕の異常な恋",
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://anime.monster-strike.com/meradeath/",
+      "beginDate": "2027-01-05T13:00:00.000Z",
+      "broadcast": "R/2027-01-05T13:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "708167",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/708167",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "カラダにイイ男",
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://karadaniiiotoko.af-original.com/",
+      "beginDate": "2027-01-02T16:00:00.000Z",
+      "broadcast": "R/2027-01-02T16:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "699329",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/699329",
           "type": "info"
         }
       ]
