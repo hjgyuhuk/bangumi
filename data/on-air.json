@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-25T00:06:44Z",
+  "updatedAt": "2026-12-25T23:53:40Z",
   "source": "https://unpkg.com/bangumi-data/dist/data.json",
-  "count": 171,
+  "count": 178,
   "items": [
     {
       "title": "海螺小姐",
@@ -41,6 +41,25 @@
           "id": "81562",
           "title": "番组计划",
           "url": "https://bgm.tv/subject/81562",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "修罗之介斩魔剑 死镰纹之男",
+      "originalTitle": "修羅之介斬魔剣 死鎌紋の男",
+      "zhHansTitles": [
+        "修罗之介斩魔剑 死镰纹之男"
+      ],
+      "type": "ova",
+      "language": "ja",
+      "beginDate": "1990-12-27T16:00:00.000Z",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "53676",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/53676",
           "type": "info"
         }
       ]
@@ -1562,28 +1581,6 @@
       ]
     },
     {
-      "title": "青之箱 第二季",
-      "originalTitle": "アオのハコ Season2",
-      "zhHansTitles": [
-        "青之箱 第二季",
-        "蓝箱 第二季"
-      ],
-      "type": "tv",
-      "language": "ja",
-      "officialSite": "https://aonohako-anime.com/",
-      "beginDate": "2026-10-04T07:30:00.000Z",
-      "broadcast": "R/2026-10-04T07:30:00.000Z/P7D",
-      "sites": [
-        {
-          "key": "bangumi",
-          "id": "548156",
-          "title": "番组计划",
-          "url": "https://bgm.tv/subject/548156",
-          "type": "info"
-        }
-      ]
-    },
-    {
       "title": "冰之城墙 第二季",
       "originalTitle": "氷の城壁(第2期)",
       "zhHansTitles": [
@@ -1622,29 +1619,6 @@
           "id": "530104",
           "title": "番组计划",
           "url": "https://bgm.tv/subject/530104",
-          "type": "info"
-        }
-      ]
-    },
-    {
-      "title": "侦探已经死了。 第二季",
-      "originalTitle": "探偵はもう、死んでいる。 Season2",
-      "zhHansTitles": [
-        "侦探已经死了。 第二季",
-        "侦探已死 第二季",
-        "侦探已经，死了。 第二季"
-      ],
-      "type": "tv",
-      "language": "ja",
-      "officialSite": "https://tanmoshi-anime.jp/Season2/",
-      "beginDate": "2026-10-07T13:30:00.000Z",
-      "broadcast": "R/2026-10-07T13:30:00.000Z/P7D",
-      "sites": [
-        {
-          "key": "bangumi",
-          "id": "393010",
-          "title": "番组计划",
-          "url": "https://bgm.tv/subject/393010",
           "type": "info"
         }
       ]
@@ -1816,27 +1790,6 @@
           "id": "568525",
           "title": "番组计划",
           "url": "https://bgm.tv/subject/568525",
-          "type": "info"
-        }
-      ]
-    },
-    {
-      "title": "黑化吧！圣女大人 第二季",
-      "originalTitle": "傷だらけ聖女より報復をこめて Season2",
-      "zhHansTitles": [
-        "黑化吧！圣女大人 第二季"
-      ],
-      "type": "tv",
-      "language": "ja",
-      "officialSite": "https://animationid.com/kizudarakeseijo2/",
-      "beginDate": "2026-10-01T15:00:00.000Z",
-      "broadcast": "R/2026-10-01T15:00:00.000Z/P7D",
-      "sites": [
-        {
-          "key": "bangumi",
-          "id": "650428",
-          "title": "番组计划",
-          "url": "https://bgm.tv/subject/650428",
           "type": "info"
         }
       ]
@@ -2296,48 +2249,6 @@
       ]
     },
     {
-      "title": "无脑魔女",
-      "originalTitle": "無脳魔女 ブレインレス・ウィッチ",
-      "zhHansTitles": [
-        "无脑魔女"
-      ],
-      "type": "web",
-      "language": "ja",
-      "officialSite": "https://www.bs4.jp/brainless-witch/",
-      "beginDate": "2026-10-15T16:00:00.000Z",
-      "broadcast": "R/2026-10-15T16:00:00.000Z/P7D",
-      "sites": [
-        {
-          "key": "bangumi",
-          "id": "358769",
-          "title": "番组计划",
-          "url": "https://bgm.tv/subject/358769",
-          "type": "info"
-        }
-      ]
-    },
-    {
-      "title": "决斗大师 LOST ～断罪的少年～",
-      "originalTitle": "Duel Masters LOST ～断罪の少年～",
-      "zhHansTitles": [
-        "决斗大师 LOST ～断罪的少年～"
-      ],
-      "type": "web",
-      "language": "ja",
-      "officialSite": "https://www.shopro.co.jp/anime/duelmasters_lost/",
-      "beginDate": "2026-10-09T12:00:00.000Z",
-      "broadcast": "R/2026-10-09T12:00:00.000Z/P7D",
-      "sites": [
-        {
-          "key": "bangumi",
-          "id": "632061",
-          "title": "番组计划",
-          "url": "https://bgm.tv/subject/632061",
-          "type": "info"
-        }
-      ]
-    },
-    {
       "title": "マゼンチュ",
       "type": "tv",
       "language": "ja",
@@ -2376,21 +2287,17 @@
       ]
     },
     {
-      "title": "愚者之夜",
-      "originalTitle": "フールナイト",
-      "zhHansTitles": [
-        "愚者之夜"
-      ],
+      "title": "メカザムライ",
       "type": "web",
       "language": "ja",
-      "officialSite": "https://foolnight.com",
-      "beginDate": "2026-11-25T16:00:00.000Z",
+      "officialSite": "https://mechasamurai.com/",
+      "beginDate": "2026-11-20T12:00:00.000Z",
       "sites": [
         {
           "key": "bangumi",
-          "id": "661692",
+          "id": "716617",
           "title": "番组计划",
-          "url": "https://bgm.tv/subject/661692",
+          "url": "https://bgm.tv/subject/716617",
           "type": "info"
         }
       ]
@@ -2441,6 +2348,26 @@
           "id": "718694",
           "title": "番组计划",
           "url": "https://bgm.tv/subject/718694",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "迪士尼 扭曲仙境 EPISODE of SAVANACLAW",
+      "originalTitle": "ディズニー ツイステッドワンダーランド ザ アニメーション ～エピソード オブ サバナクロー～",
+      "zhHansTitles": [
+        "迪士尼 扭曲仙境 EPISODE of SAVANACLAW"
+      ],
+      "type": "web",
+      "language": "ja",
+      "beginDate": "2026-12-23T08:00:00.000Z",
+      "broadcast": "R/2026-12-23T08:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "524988",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/524988",
           "type": "info"
         }
       ]
@@ -2701,7 +2628,8 @@
       "title": "拉面赤猫 第二季",
       "originalTitle": "ラーメン赤猫 其の二",
       "zhHansTitles": [
-        "拉面赤猫 第二季"
+        "拉面赤猫 第二季",
+        "赤猫拉面 第二季"
       ],
       "type": "tv",
       "language": "ja",
@@ -2954,7 +2882,8 @@
       "title": "残月下的梅赛德斯～转生成吸血鬼贵族却面临被抛弃的命运，所以我要制霸地下城～",
       "originalTitle": "欠けた月のメルセデス",
       "zhHansTitles": [
-        "残月下的梅赛德斯～转生成吸血鬼贵族却面临被抛弃的命运，所以我要制霸地下城～"
+        "残月下的梅赛德斯～转生成吸血鬼贵族却面临被抛弃的命运，所以我要制霸地下城～",
+        "残月下的梅赛德斯"
       ],
       "type": "tv",
       "language": "ja",
@@ -3123,7 +3052,8 @@
       "title": "虎鸫",
       "originalTitle": "虎鶫 -TSUGUMI PROJECT-",
       "zhHansTitles": [
-        "虎鸫"
+        "虎鸫",
+        "虎鸫 -TSUGUMI PROJECT-"
       ],
       "type": "tv",
       "language": "ja",
@@ -3144,7 +3074,8 @@
       "title": "伤口和绷带",
       "originalTitle": "傷口と包帯",
       "zhHansTitles": [
-        "伤口和绷带"
+        "伤口和绷带",
+        "伤口与绷带"
       ],
       "type": "tv",
       "language": "ja",
@@ -3163,7 +3094,7 @@
     },
     {
       "title": "蝙蝠杀手",
-      "originalTitle": "ムルシエラゴ",
+      "originalTitle": "MURCIÉLAGO-ムルシエラゴ-",
       "zhHansTitles": [
         "蝙蝠杀手"
       ],
@@ -3229,7 +3160,7 @@
     },
     {
       "title": "在异世界获得超强能力的我，在现实世界照样无敌～等级提升改变人生命运～ 第二季",
-      "originalTitle": "異世界でチート能力を手にした俺は、現実世界をも無双する～レベルアップは人生を変えた～ 2nd Season",
+      "originalTitle": "異世界でチート能力を手にした俺は、現実世界をも無双する ～レベルアップは人生を変えた～ 2nd Season",
       "zhHansTitles": [
         "在异世界获得超强能力的我，在现实世界照样无敌～等级提升改变人生命运～ 第二季"
       ],
@@ -3338,7 +3269,8 @@
       "title": "SSS级重生猎人",
       "originalTitle": "死して生きるSSS級ハンター",
       "zhHansTitles": [
-        "SSS级重生猎人"
+        "SSS级重生猎人",
+        "SSS級死而復生的獵人"
       ],
       "type": "tv",
       "language": "ja",
@@ -3357,7 +3289,7 @@
     },
     {
       "title": "婚姻剧毒 第二季",
-      "originalTitle": "マリッジトキシン 第2期",
+      "originalTitle": "マリッジトキシン -下呂家篇-",
       "zhHansTitles": [
         "婚姻剧毒 第二季"
       ],
@@ -3400,7 +3332,7 @@
     },
     {
       "title": "世界顶尖的暗杀者转生为异世界贵族 第二季",
-      "originalTitle": "世界最高の暗殺者、異世界貴族に転生する Season 2",
+      "originalTitle": "世界最高の暗殺者、異世界貴族に転生する Season2",
       "zhHansTitles": [
         "世界顶尖的暗杀者转生为异世界贵族 第二季"
       ],
@@ -3463,7 +3395,7 @@
     },
     {
       "title": "坂本日常 第二季",
-      "originalTitle": "SAKAMOTO DAYS 第2期",
+      "originalTitle": "SAKAMOTO DAYS(第2期)",
       "zhHansTitles": [
         "坂本日常 第二季"
       ],
@@ -3554,6 +3486,213 @@
           "id": "699329",
           "title": "番组计划",
           "url": "https://bgm.tv/subject/699329",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "一式小姐想要知晓恋爱。",
+      "originalTitle": "一式さんは恋を知りたい。",
+      "zhHansTitles": [
+        "一式小姐想要知晓恋爱。"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://isshikisan-anime.com/",
+      "beginDate": "2026-01-07T13:30:00.000Z",
+      "broadcast": "R/2026-01-07T13:30:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "598013",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/598013",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "狼与香辛料 行商邂逅贤狼 第二季",
+      "originalTitle": "狼と香辛料 MERCHANT MEETS THE WISE WOLF(第2期)",
+      "zhHansTitles": [
+        "狼与香辛料 行商邂逅贤狼 第二季"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://spice-and-wolf.com/",
+      "beginDate": "2027-01-13T15:00:00.000Z",
+      "broadcast": "R/2027-01-13T15:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "514926",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/514926",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "我与悠兄！",
+      "originalTitle": "俺と悠兄！",
+      "zhHansTitles": [
+        "我与悠兄！",
+        "正太哥哥"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://oretoyunii.com/",
+      "beginDate": "2027-01-10T13:00:00.000Z",
+      "broadcast": "R/2027-01-10T13:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "545967",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/545967",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "新美味大挑战",
+      "originalTitle": "新 美味しんぼ",
+      "zhHansTitles": [
+        "新美味大挑战"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "http://shin-oishinbo-anime.com/",
+      "beginDate": "2027-01-04T17:00:00.000Z",
+      "broadcast": "R/2027-01-04T17:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "702455",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/702455",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "淘气！刀剑乱舞",
+      "originalTitle": "わんぱく！刀剣乱舞",
+      "zhHansTitles": [
+        "淘气！刀剑乱舞"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://touken-ranbu.athree3pr.com/",
+      "beginDate": "2027-01-06T12:54:00.000Z",
+      "broadcast": "R/2027-01-06T12:54:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "475065",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/475065",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "只狼：永不言败",
+      "originalTitle": "SEKIRO: NO DEFEAT",
+      "zhHansTitles": [
+        "只狼：永不言败"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://sekiro-anime.jp/",
+      "beginDate": "2027-01-06T13:30:00.000Z",
+      "broadcast": "R/2027-01-06T13:30:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "707262",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/707262",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "结界师的一轮华",
+      "originalTitle": "結界師の一輪華",
+      "zhHansTitles": [
+        "结界师的一轮华"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://kekkaishi-ichirinka-anime.com/",
+      "beginDate": "2027-01-06T14:00:00.000Z",
+      "broadcast": "R/2027-01-06T14:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "579425",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/579425",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "阿尔卡纳蒂亚",
+      "originalTitle": "アルカナディア",
+      "zhHansTitles": [
+        "阿尔卡纳蒂亚"
+      ],
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://www.arcanadea-anime.com/",
+      "beginDate": "2027-01-09T16:30:00.000Z",
+      "broadcast": "R/2027-01-09T16:30:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "529682",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/529682",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "百日成王",
+      "originalTitle": "俺が100日で王になる",
+      "zhHansTitles": [
+        "百日成王"
+      ],
+      "type": "web",
+      "language": "ja",
+      "officialSite": "https://100nichi-o.com/",
+      "beginDate": "2027-01-06T16:25:00.000Z",
+      "broadcast": "R/2027-01-06T16:25:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "607929",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/607929",
+          "type": "info"
+        }
+      ]
+    },
+    {
+      "title": "カードファイト!! ヴァンガード ベールリフト",
+      "type": "tv",
+      "language": "ja",
+      "officialSite": "https://anime.cf-vanguard.com/veillift/",
+      "beginDate": "2027-01-08T23:00:00.000Z",
+      "broadcast": "R/2027-01-08T23:00:00.000Z/P7D",
+      "sites": [
+        {
+          "key": "bangumi",
+          "id": "640766",
+          "title": "番组计划",
+          "url": "https://bgm.tv/subject/640766",
           "type": "info"
         }
       ]
